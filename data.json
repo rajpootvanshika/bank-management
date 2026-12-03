@@ -1,0 +1,38 @@
+class bank:
+    database="data.json"
+    data=[] 
+
+@staticmethod
+def update():
+    with open("data.json","W")as fs:
+    fs.write(json.dumps(bank.data))
+  
+
+    def createaccount(self):
+        info={
+            "name":input("enter your name:"),
+            "age":int(input("enter your age:")),
+            "contact":int(input("enter your contact:")),
+            "email":input ("enter your email id:"),
+            "pin":int(input("enter your pin:")),
+            "accountNo.":1234,
+            "balance":0  
+          }
+        if info["age"]<18 or len(str(info["pin"]))!=4:
+            print("bank account cannot be created...")
+
+        else:
+            print("bank account created successfully...")  
+            for key,value in info.items():
+                print(f"{key}:{value}")
+
+print("press 1 for creating account")
+print("press 2 for accessing account details")
+print("press 3 for updating account deatails")
+print("press 4 for deleting account")
+user = bank()
+
+choice= int(input("enter your choice:"))
+
+
+
